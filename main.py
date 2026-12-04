@@ -7,6 +7,8 @@ just the little red bar staring back at you.
 import os
 
 # The entry: one emoji, nothing else.
+# A drained battery says it all: the wallet has no charge left to spend,
+# yet the red bar still glows — broke, but somehow still switched on.
 EMOJI = "\U0001faab"  # 🪫 low battery — wallet fully drained
 ENTRY_FILENAME = "entry.txt"
 PAYLOAD = EMOJI + "\n"
